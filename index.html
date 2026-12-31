@@ -159,6 +159,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .b-mid{background:var(--mid-soft);color:var(--mid)}
 .b-low{background:var(--low-soft);color:var(--low)}
 .a-mark{display:inline-block;margin-left:8px;font-family:var(--mono);font-size:10px;font-weight:600;letter-spacing:.03em;line-height:1.7;color:var(--note);background:var(--note-soft);border:1px solid var(--note-line);padding:0 6px;border-radius:3px;vertical-align:2px;white-space:nowrap}
+.study{display:inline-block;margin-left:6px;font-family:var(--mono);font-size:10px;font-weight:600;line-height:1.7;padding:0 6px;border-radius:3px;vertical-align:2px;white-space:nowrap}
+.st-key{background:var(--must);color:var(--bg)}
+.st-recite{background:var(--must-soft);color:var(--must)}
+.st-understand{background:var(--mid-soft);color:var(--mid)}
+.st-know{background:var(--low-soft);color:var(--low)}
 
 /* hero */
 .hero{
@@ -366,6 +371,13 @@ td .f{font-size:12.5px}
       <div class="row"><span class="b b-mid">理解</span><span>帮助把知识串起来</span></div>
       <div class="row"><span class="b b-low">了解</span><span>认出即可，不要求展开</span></div>
     </div>
+    <div class="side-legend">
+      <p class="legend-title">学习要求</p>
+      <div class="row"><span class="study st-key">背诵·重点</span><span>必须能默写</span></div>
+      <div class="row"><span class="study st-recite">背诵</span><span>要能默写</span></div>
+      <div class="row"><span class="study st-understand">理解</span><span>理解逻辑即可</span></div>
+      <div class="row"><span class="study st-know">了解</span><span>知道是什么即可</span></div>
+    </div>
   </aside>
 
   <main class="main" id="main">
@@ -426,7 +438,18 @@ td .f{font-size:12.5px}
 
       <p>录音里，老师把题型、复习范围和答题口径都讲得很直接。这一节先把这些信息集中成表。后面每一章都先用一张考点表列出“要掌握什么、怎么考、多重要”，再把难懂的地方讲透。</p>
 
-      <div class="table-wrap wide">
+            <div class="callout exam">
+        <span class="label">笔记标注</span>
+        <div class="body">
+          <p><strong>学习要求标签（整理笔记时按这个分栏）：</strong></p>
+          <p><span class="study st-key">背诵·重点</span> 必须能默写，且考试概率高：基本假定、BLUE、t/F 检验、R²、多重共线性四段、异方差/自相关的定义、后果、检验、修正、材料分析两步法。</p>
+          <p><span class="study st-recite">背诵</span> 要能默写：定义、公式、步骤、结论句式。</p>
+          <p><span class="study st-understand">理解</span> 理解逻辑，能用自己的话解释，不要求逐字背。</p>
+          <p><span class="study st-know">了解</span> 知道是什么即可，不展开。</p>
+          <p><strong>重要度标签（原有）：</strong>必考（红）、高频（绿）、理解（蓝）、了解（灰）；A卷标记（琥珀）表示该节在 A 卷选择题里考过。</p>
+        </div>
+      </div>
+<div class="table-wrap wide">
         <table>
           <caption>表 0-1 · 五种题型与复习动作</caption>
           <thead>
@@ -502,7 +525,7 @@ td .f{font-size:12.5px}
         </table>
       </div>
 
-      <h3>复习顺序：从必考到理解</h3>
+      <h3>复习顺序：从必考到理解<span class="study st-know">了解</span></h3>
       <ol>
         <li><strong>基本假定</strong>：必须能默写“名称 + 公式或文字解释”，只写名称只能得部分分。</li>
         <li><strong>三大检验</strong>：R² 与调整 R²、t 检验、F 检验。练熟“报告统计量 → 比较临界值或 0.05 → 拒绝 / 不拒绝 → 说明谁对谁有显著影响”的四步写法。</li>
@@ -528,7 +551,7 @@ td .f{font-size:12.5px}
         </div>
       </div>
 
-      <h3>零基础先补：十个词</h3>
+      <h3>零基础先补：十个词<span class="study st-understand">理解</span></h3>
       <p>如果下面这些词看着眼生，先花五分钟看这张表。后面各章会反复用到它们。</p>
       <div class="table-wrap wide">
         <table>
@@ -590,7 +613,18 @@ td .f{font-size:12.5px}
           </tbody>
         </table>
       </div>
-    </section>
+          <h3>各节学习要求总表（整理笔记用）<span class="study st-know">了解</span></h3>
+      <p>下面这张表按二级标题列出每一节的学习要求：先看“背诵·重点”，再背“背诵”，其余按“理解”“了解”处理。重要度是考试概率，学习要求是复习动作；两列一起看。</p>
+      <div class="table-wrap wide">
+        <table>
+          <caption>表 0-4 · 各节学习要求总表（背诵 / 理解 / 了解）</caption>
+          <thead><tr><th>章节</th><th>二级标题</th><th>学习要求</th><th>重要度</th></tr></thead>
+          <tbody>
+<tr><td>考试全景与复习优先级</td><td>复习顺序：从必考到理解</td><td><span class="study st-know">了解</span></td><td><span class="b b-low">了解</span></td></tr><tr><td>考试全景与复习优先级</td><td>零基础先补：十个词</td><td><span class="study st-understand">理解</span></td><td><span class="b b-mid">理解</span></td></tr><tr><td>导论：计量经济学是什么</td><td>1.1 计量经济学的定义</td><td><span class="study st-recite">背诵</span></td><td><span class="b b-high">高频</span></td></tr><tr><td>导论：计量经济学是什么</td><td>1.2 研究步骤与模型设定</td><td><span class="study st-recite">背诵</span></td><td><span class="b b-high">高频</span></td></tr><tr><td>导论：计量经济学是什么</td><td>1.3 模型三要素：变量、参数、随机扰动项</td><td><span class="study st-recite">背诵</span></td><td><span class="b b-high">高频</span></td></tr><tr><td>导论：计量经济学是什么</td><td>1.4 常用的数据类型</td><td><span class="study st-recite">背诵</span></td><td><span class="b b-high">高频</span></td></tr><tr><td>导论：计量经济学是什么</td><td>1.5 模型检验的四种类型</td><td><span class="study st-recite">背诵</span></td><td><span class="b b-high">高频</span></td></tr><tr><td>导论：计量经济学是什么</td><td>1.6 模型应用的四个方面</td><td><span class="study st-key">背诵·重点</span></td><td><span class="b b-must">必考</span></td></tr><tr><td>导论：计量经济学是什么</td><td>1.7 相关分析与回归分析的区别</td><td><span class="study st-understand">理解</span></td><td><span class="b b-high">高频</span></td></tr><tr><td>导论：计量经济学是什么</td><td>1.8 总体回归函数与样本回归函数</td><td><span class="study st-key">背诵·重点</span></td><td><span class="b b-must">必考</span></td></tr><tr><td>一元线性回归模型</td><td>2.1 模型形式与含义</td><td><span class="study st-recite">背诵</span></td><td><span class="b b-high">高频</span></td></tr><tr><td>一元线性回归模型</td><td>2.2 基本假定（简答 100%）</td><td><span class="study st-key">背诵·重点</span></td><td><span class="b b-must">必考</span></td></tr><tr><td>一元线性回归模型</td><td>2.3 最小二乘法（OLS）的原理与估计量</td><td><span class="study st-key">背诵·重点</span></td><td><span class="b b-must">必考</span></td></tr><tr><td>一元线性回归模型</td><td>2.4 回归线的四条性质</td><td><span class="study st-recite">背诵</span></td><td><span class="b b-high">高频</span></td></tr><tr><td>一元线性回归模型</td><td>2.5 最佳线性无偏估计量（BLUE）</td><td><span class="study st-key">背诵·重点</span></td><td><span class="b b-must">必考</span></td></tr><tr><td>一元线性回归模型</td><td>2.6 可决系数与平方和分解</td><td><span class="study st-key">背诵·重点</span></td><td><span class="b b-must">必考</span></td></tr><tr><td>一元线性回归模型</td><td>2.7 t 检验与置信区间</td><td><span class="study st-key">背诵·重点</span></td><td><span class="b b-must">必考</span></td></tr><tr><td>一元线性回归模型</td><td>2.8 经济意义与对数模型</td><td><span class="study st-recite">背诵</span></td><td><span class="b b-high">高频</span></td></tr><tr><td>一元线性回归模型</td><td>2.9 预测</td><td><span class="study st-know">了解</span></td><td><span class="b b-low">了解</span></td></tr><tr><td>多元线性回归模型</td><td>3.1 多元线性回归模型</td><td><span class="study st-understand">理解</span></td><td><span class="b b-mid">理解</span></td></tr><tr><td>多元线性回归模型</td><td>3.2 基本假定：多了一条“无多重共线性”</td><td><span class="study st-key">背诵·重点</span></td><td><span class="b b-must">必考</span></td></tr><tr><td>多元线性回归模型</td><td>3.3 可决系数与调整 R²</td><td><span class="study st-key">背诵·重点</span></td><td><span class="b b-must">必考</span></td></tr><tr><td>多元线性回归模型</td><td>3.4 F 检验：所有解释变量的联合显著性</td><td><span class="study st-key">背诵·重点</span></td><td><span class="b b-must">必考</span></td></tr><tr><td>多元线性回归模型</td><td>3.5 t 检验：单个解释变量的显著性</td><td><span class="study st-key">背诵·重点</span></td><td><span class="b b-must">必考</span></td></tr><tr><td>多元线性回归模型</td><td>3.6 自由度小结</td><td><span class="study st-recite">背诵</span></td><td><span class="b b-high">高频</span></td></tr><tr><td>多重共线性</td><td>4.1 定义与类型</td><td><span class="study st-key">背诵·重点</span></td><td><span class="b b-must">必考</span></td></tr><tr><td>多重共线性</td><td>4.2 产生原因</td><td><span class="study st-recite">背诵</span></td><td><span class="b b-must">必考</span></td></tr><tr><td>多重共线性</td><td>4.3 后果</td><td><span class="study st-key">背诵·重点</span></td><td><span class="b b-must">必考</span></td></tr><tr><td>多重共线性</td><td>4.4 检验方法</td><td><span class="study st-key">背诵·重点</span></td><td><span class="b b-must">必考</span></td></tr><tr><td>多重共线性</td><td>4.5 补救措施</td><td><span class="study st-key">背诵·重点</span></td><td><span class="b b-must">必考</span></td></tr><tr><td>多重共线性</td><td>4.6 为什么 R²、F 很大，t 却不显著？</td><td><span class="study st-understand">理解</span></td><td><span class="b b-high">高频</span></td></tr><tr><td>异方差</td><td>5.1 定义：什么算异方差</td><td><span class="study st-key">背诵·重点</span></td><td><span class="b b-must">必考</span></td></tr><tr><td>异方差</td><td>5.2 产生原因与表现形式</td><td><span class="study st-know">了解</span></td><td><span class="b b-low">了解</span></td></tr><tr><td>异方差</td><td>5.3 后果：三条必须记住</td><td><span class="study st-key">背诵·重点</span></td><td><span class="b b-must">必考</span></td></tr><tr><td>异方差</td><td>5.4 检验方法</td><td><span class="study st-key">背诵·重点</span></td><td><span class="b b-must">必考</span></td></tr><tr><td>异方差</td><td>5.5 修正：加权最小二乘法（WLS）</td><td><span class="study st-key">背诵·重点</span></td><td><span class="b b-must">必考</span></td></tr><tr><td>异方差</td><td>5.6 异方差在材料分析题里的位置</td><td><span class="study st-understand">理解</span></td><td><span class="b b-high">高频</span></td></tr><tr><td>自相关</td><td>6.1 定义：AR(1) 与一阶自相关系数</td><td><span class="study st-key">背诵·重点</span></td><td><span class="b b-must">必考</span></td></tr><tr><td>自相关</td><td>6.2 产生原因与表现</td><td><span class="study st-understand">理解</span></td><td><span class="b b-high">高频</span></td></tr><tr><td>自相关</td><td>6.3 后果：与异方差完全对称</td><td><span class="study st-key">背诵·重点</span></td><td><span class="b b-must">必考</span></td></tr><tr><td>自相关</td><td>6.4 检验方法</td><td><span class="study st-key">背诵·重点</span></td><td><span class="b b-must">必考</span></td></tr><tr><td>自相关</td><td>6.5 修正：广义差分法与科克伦-奥克特法</td><td><span class="study st-key">背诵·重点</span></td><td><span class="b b-must">必考</span></td></tr><tr><td>自相关</td><td>6.6 异方差与自相关对照</td><td><span class="study st-understand">理解</span></td><td><span class="b b-high">高频</span></td></tr><tr><td>材料分析题模板</td><td>9.1 共同前半段：五步走</td><td><span class="study st-key">背诵·重点</span></td><td><span class="b b-must">必考</span></td></tr><tr><td>材料分析题模板</td><td>9.2 异方差路线：White / BP → WLS</td><td><span class="study st-key">背诵·重点</span></td><td><span class="b b-must">必考</span></td></tr><tr><td>材料分析题模板</td><td>9.3 自相关路线：DW / BG → 科克伦-奥克特法</td><td><span class="study st-key">背诵·重点</span></td><td><span class="b b-must">必考</span></td></tr><tr><td>材料分析题模板</td><td>9.4 EViews 输出怎么读</td><td><span class="study st-recite">背诵</span></td><td><span class="b b-high">高频</span></td></tr><tr><td>材料分析题模板</td><td>9.5 最后怎么判断“哪个模型更好”</td><td><span class="study st-recite">背诵</span></td><td><span class="b b-high">高频</span></td></tr><tr><td>选择判断易错点</td><td>10.1 回归基础</td><td><span class="study st-understand">理解</span></td><td><span class="b b-high">高频</span></td></tr><tr><td>选择判断易错点</td><td>10.2 多重共线性</td><td><span class="study st-understand">理解</span></td><td><span class="b b-high">高频</span></td></tr><tr><td>选择判断易错点</td><td>10.3 异方差与自相关</td><td><span class="study st-understand">理解</span></td><td><span class="b b-high">高频</span></td></tr><tr><td>计算题专项</td><td>手算技巧</td><td><span class="study st-recite">背诵</span></td><td><span class="b b-high">高频</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+</section>
 
     <!-- ============================================================ 01 -->
     <section class="sec" id="s1">
@@ -686,14 +720,14 @@ td .f{font-size:12.5px}
         </table>
       </div>
 
-      <h3>1.1 计量经济学的定义<span class="a-mark">A卷 Q1、Q25</span></h3>
+      <h3>1.1 计量经济学的定义<span class="a-mark">A卷 Q1、Q25</span><span class="study st-recite">背诵</span></h3>
       <div class="def">
         <span class="label">Definition · 定义</span>
         <p>计量经济学是以<strong>经济理论</strong>和<strong>经济数据事实</strong>为基础，运用<strong>数学方法</strong>和<strong>统计学方法</strong>建立数学模型，研究经济数量关系和规律的一门经济学分支学科。</p>
         <p>它是经济学、统计学、数学三个学科的综合。老师一般不会直接让你背定义，但选择题里会出现。</p>
       </div>
 
-      <h3>1.2 研究步骤与模型设定<span class="a-mark">A卷 Q20</span></h3>
+      <h3>1.2 研究步骤与模型设定<span class="a-mark">A卷 Q20</span><span class="study st-recite">背诵</span></h3>
       <p>计量经济学的研究过程是四步：<strong>模型设定 → 参数估计 → 模型检验 → 模型应用</strong>。这四步是选择题的常客，也常作为简答题的框架。</p>
       <ul>
         <li><strong>模型设定</strong>：根据经济理论、数据可得性和变量独立性，确定模型包含哪些变量、采用什么数学形式，并对参数的符号和大小有理论上的预期。</li>
@@ -708,7 +742,7 @@ td .f{font-size:12.5px}
         <li><strong>期望值的决定</strong>：根据已有理论或经验，事先知道参数的符号应该是正还是负、大小大概多少；这其实就是对模型的经济意义提出要求。</li>
       </ol>
 
-      <h3>1.3 模型三要素：变量、参数、随机扰动项<span class="a-mark">A卷 Q2</span></h3>
+      <h3>1.3 模型三要素：变量、参数、随机扰动项<span class="a-mark">A卷 Q2</span><span class="study st-recite">背诵</span></h3>
       <ul>
         <li><strong>变量</strong>：被解释变量（因变量）<span class="f">Y</span> 是受影响的变量；解释变量（自变量）<span class="f">X</span> 是影响 <span class="f">Y</span> 的变量。在本课程的模型里，<span class="f">Y</span> 称为<strong>内生变量</strong>，<span class="f">X</span> 称为<strong>外生变量</strong>。外生只是相对当前模型而言，并不表示 <span class="f">X</span> 在现实中不受任何变量影响。</li>
         <li><strong>参数</strong>：<span class="f">β<sub>1</sub>、β<sub>2</sub></span> 等待确定的常数。参数真实存在，但不可观测，只能通过计量经济学模型估计出来。</li>
@@ -722,7 +756,7 @@ td .f{font-size:12.5px}
         </div>
       </div>
 
-      <h3>1.4 常用的数据类型<span class="a-mark">A卷 Q3</span></h3>
+      <h3>1.4 常用的数据类型<span class="a-mark">A卷 Q3</span><span class="study st-recite">背诵</span></h3>
       <div class="table-wrap">
         <table>
           <caption>表 1-2 · 四种数据类型的区分</caption>
@@ -758,7 +792,7 @@ td .f{font-size:12.5px}
         </table>
       </div>
 
-      <h3>1.5 模型检验的四种类型<span class="a-mark">A卷 Q10、Q23</span></h3>
+      <h3>1.5 模型检验的四种类型<span class="a-mark">A卷 Q10、Q23</span><span class="study st-recite">背诵</span></h3>
       <div class="table-wrap">
         <table>
           <caption>表 1-3 · 模型检验四类型（简答/多选高频）</caption>
@@ -792,7 +826,7 @@ td .f{font-size:12.5px}
       <p>老师特别说明：<strong>多重共线性、异方差、自相关</strong>属于“计量经济学检验”；<strong>拟合优度、t 检验、F 检验、DW 检验</strong>在本课程里统称为“统计检验”。多选题如果问“哪些属于统计检验”，要按这个口径选。</p>
       <p><strong>别名：</strong>计量经济学检验也叫<strong>二级检验</strong>（A卷 Q23）。</p>
 
-      <h3>1.6 模型应用的四个方面<span class="a-mark">A卷 Q22</span></h3>
+      <h3>1.6 模型应用的四个方面<span class="a-mark">A卷 Q22</span><span class="study st-key">背诵·重点</span></h3>
       <p>老师说这部分“接近一定会考”，尤其爱出多选题。四个方面可以用一句话区分：</p>
       <ul>
         <li><strong>结构分析</strong>：用估计出来的参数分析变量之间的数量关系。讨论经济意义本身就是结构分析。</li>
@@ -801,7 +835,7 @@ td .f{font-size:12.5px}
         <li><strong>检验和发展经济理论</strong>：看估计结果是否符合经济理论，是否符合预期的符号和大小。</li>
       </ul>
 
-      <h3>1.7 相关分析与回归分析的区别<span class="a-mark">A卷 Q4、Q26</span></h3>
+      <h3>1.7 相关分析与回归分析的区别<span class="a-mark">A卷 Q4、Q26</span><span class="study st-understand">理解</span></h3>
       <div class="table-wrap">
         <table>
           <caption>表 1-4 · 相关分析与回归分析</caption>
@@ -840,7 +874,7 @@ td .f{font-size:12.5px}
       <p>另外，相关关系与函数关系不同：函数关系是确定的对应关系，相关关系是不确定的统计关系。我们平时说的“相关系数”本质上是一阶（简单）相关系数，只能度量线性相关程度，二阶以上的关系看不出来。</p>
       <p><strong>补充（A卷 Q4）：</strong>回归分析的实质，是由解释变量去估计被解释变量的<strong>（条件）平均值</strong>，即估计 <span class="f">E(Y | X)</span>。相关分析不区分自变量、因变量，也不能说明因果。</p>
 
-      <h3>1.8 总体回归函数与样本回归函数（必考）</h3>
+      <h3>1.8 总体回归函数与样本回归函数<span class="study st-key">背诵·重点</span></h3>
       <p>这是第一章最典型的考法：给出几条式子，问你哪条是总体回归函数、哪条是样本回归函数，哪条是条件均值形式、哪条是个别值形式。</p>
       <div class="eq"><span class="dim">总体回归函数 PRF</span>
 条件均值形式： E(Y | X<sub>i</sub>) = β<sub>1</sub> + β<sub>2</sub>X<sub>i</sub>
@@ -975,7 +1009,7 @@ td .f{font-size:12.5px}
         </table>
       </div>
 
-      <h3>2.1 模型形式与含义<span class="a-mark">A卷 Q5</span></h3>
+      <h3>2.1 模型形式与含义<span class="a-mark">A卷 Q5</span><span class="study st-recite">背诵</span></h3>
       <div class="eq">总体回归函数的个别值形式：
 Y<sub>i</sub> = β<sub>1</sub> + β<sub>2</sub>X<sub>i</sub> + u<sub>i</sub>，  i = 1, 2, …, n
 
@@ -988,7 +1022,7 @@ E(Y | X<sub>i</sub>) = β<sub>1</sub> + β<sub>2</sub>X<sub>i</sub></div>
       </ul>
       <p>老师说，一元线性回归方程的一般形式，用总体回归函数的个别值形式来写，就是上面的 <span class="f">Y<sub>i</sub> = β<sub>1</sub> + β<sub>2</sub>X<sub>i</sub> + u<sub>i</sub></span>。</p>
 
-      <h3>2.2 基本假定（简答 100%）<span class="a-mark">A卷 Q21</span></h3>
+      <h3>2.2 基本假定（简答 100%）<span class="a-mark">A卷 Q21</span><span class="study st-key">背诵·重点</span></h3>
       <p>这一节是全篇最重要的地方。答题时每一条都要写“名称 + 公式或文字解释”，只写名称只能得部分分。模型设定本身也是一条前提：变量选得不多不少，函数形式正确。核心打分点是随机扰动项的五条假定。</p>
       <div class="table-wrap wide">
         <table>
@@ -1046,7 +1080,7 @@ E(Y | X<sub>i</sub>) = β<sub>1</sub> + β<sub>2</sub>X<sub>i</sub></div>
         </div>
       </div>
 
-      <h3>2.3 最小二乘法（OLS）的原理与估计量</h3>
+      <h3>2.3 最小二乘法（OLS）的原理与估计量<span class="study st-key">背诵·重点</span></h3>
       <div class="def">
         <span class="label">Principle · 最小二乘原理</span>
         <p>选择参数的估计值，使<strong>残差平方和最小</strong>：</p>
@@ -1062,7 +1096,7 @@ E(Y | X<sub>i</sub>) = β<sub>1</sub> + β<sub>2</sub>X<sub>i</sub></div>
 σ̂² = RSS / (n − 2)   <span class="dim">（σ² 未知时用 σ̂² 代替）</span></div>
       <p>老师要求记住“最小二乘法原理是残差平方和最小”，一般不会单独让你背最小二乘的原理，更多是在<strong>加权最小二乘法</strong>里问。</p>
 
-      <h3>2.4 回归线的四条性质</h3>
+      <h3>2.4 回归线的四条性质<span class="study st-recite">背诵</span></h3>
       <ol>
         <li><strong>估计值的均值等于实际值的均值</strong>：<span class="f">(1/n)ΣŶ<sub>i</sub> = Ȳ</span>。</li>
         <li><strong>残差的均值为零</strong>：<span class="f">Σe<sub>i</sub> = 0</span>，即 <span class="f">ē = 0</span>。</li>
@@ -1071,7 +1105,7 @@ E(Y | X<sub>i</sub>) = β<sub>1</sub> + β<sub>2</sub>X<sub>i</sub></div>
       </ol>
       <p>由此还可以推出：样本回归线一定通过样本均值点 <span class="f">(X̄, Ȳ)</span>。这些性质可以用文字也可以用公式表述，选择题、判断题经常考。</p>
 
-      <h3>2.5 最佳线性无偏估计量（BLUE）<span class="a-mark">A卷 Q6</span></h3>
+      <h3>2.5 最佳线性无偏估计量（BLUE）<span class="a-mark">A卷 Q6</span><span class="study st-key">背诵·重点</span></h3>
       <div class="def">
         <span class="label">BLUE · 最佳线性无偏估计量</span>
         <p>在经典基本假定下，最小二乘估计量是最佳线性无偏估计量（Best Linear Unbiased Estimator，BLUE），这就是<strong>高斯-马尔可夫定理</strong>。</p>
@@ -1083,7 +1117,7 @@ E(Y | X<sub>i</sub>) = β<sub>1</sub> + β<sub>2</sub>X<sub>i</sub></div>
       </ul>
       <p>参数的概率分布：在正态性假定下，<span class="f">β̂<sub>2</sub> ~ N(β<sub>2</sub>, Var(β̂<sub>2</sub>))</span>，均值等于它自身的真实值，方差的具体公式不用背，知道“β̂ 服从正态分布，均值是 β”即可。</p>
 
-      <h3>2.6 可决系数与平方和分解<span class="a-mark">A卷 Q7</span></h3>
+      <h3>2.6 可决系数与平方和分解<span class="a-mark">A卷 Q7</span><span class="study st-key">背诵·重点</span></h3>
       <div class="table-wrap">
         <table>
           <caption>表 2-3 · 三个平方和与可决系数</caption>
@@ -1130,7 +1164,7 @@ E(Y | X<sub>i</sub>) = β<sub>1</sub> + β<sub>2</sub>X<sub>i</sub></div>
         </div>
       </div>
 
-      <h3>2.7 t 检验与置信区间<span class="a-mark">A卷 Q9</span></h3>
+      <h3>2.7 t 检验与置信区间<span class="a-mark">A卷 Q9</span><span class="study st-key">背诵·重点</span></h3>
       <p>t 检验用来判断单个解释变量对被解释变量是否有显著影响。一元时，原假设是 <span class="f">H<sub>0</sub>: β<sub>2</sub> = 0</span>，备择假设是 <span class="f">H<sub>1</sub>: β<sub>2</sub> ≠ 0</span>。</p>
       <div class="eq">t 统计量： t = (β̂<sub>2</sub> − β<sub>2</sub>) / se(β̂<sub>2</sub>)
 在 H<sub>0</sub>: β<sub>2</sub> = 0 下： t = β̂<sub>2</sub> / se(β̂<sub>2</sub>) ~ t(n − 2)
@@ -1148,7 +1182,7 @@ E(Y | X<sub>i</sub>) = β<sub>1</sub> + β<sub>2</sub>X<sub>i</sub></div>
       <div class="eq">β̂<sub>2</sub> ± t<sub>α/2</sub>(n − 2) · se(β̂<sub>2</sub>)
 <span class="dim">若 0 落在区间内 ⇒ 不拒绝 β<sub>2</sub> = 0；若 0 不在区间内 ⇒ 拒绝 β<sub>2</sub> = 0</span></div>
 
-      <h3>2.8 经济意义与对数模型<span class="a-mark">A卷 Q5</span></h3>
+      <h3>2.8 经济意义与对数模型<span class="a-mark">A卷 Q5</span><span class="study st-recite">背诵</span></h3>
       <p>写经济意义时，系数就是“X 每增加 1 个单位，Y 平均变化多少”。但只要出现对数，解释就变了。老师总结成一句话：<strong>谁取了对数，谁就变成百分号</strong>。</p>
       <div class="table-wrap wide">
         <table>
@@ -1186,7 +1220,7 @@ E(Y | X<sub>i</sub>) = β<sub>1</sub> + β<sub>2</sub>X<sub>i</sub></div>
       </div>
       <p>严格地说，<span class="f">ln Y = β<sub>1</sub> + β<sub>2</sub>X</span> 中 <span class="f">X</span> 增加 1 单位时，<span class="f">Y</span> 的精确变化是 <span class="f">(e<sup>β₂</sup> − 1) × 100%</span>，近似为 <span class="f">100β₂%</span>；考试用近似解释即可。</p>
 
-      <h3>2.9 预测</h3>
+      <h3>2.9 预测<span class="study st-know">了解</span></h3>
       <p>老师明确说：“预测值这一个我们跳过去了，不需要做预测值的问题。”所以预测部分只需知道“模型应用里有经济预测”这个条目，不用练预测区间。</p>
     </section>
 
@@ -1270,7 +1304,7 @@ E(Y | X<sub>i</sub>) = β<sub>1</sub> + β<sub>2</sub>X<sub>i</sub></div>
         </table>
       </div>
 
-      <h3>3.1 多元线性回归模型</h3>
+      <h3>3.1 多元线性回归模型<span class="study st-understand">理解</span></h3>
       <div class="eq">总体回归函数：
 Y<sub>i</sub> = β<sub>1</sub> + β<sub>2</sub>X<sub>2i</sub> + β<sub>3</sub>X<sub>3i</sub> + … + β<sub>k</sub>X<sub>ki</sub> + u<sub>i</sub>
 
@@ -1282,7 +1316,7 @@ e<sub>i</sub> = Y<sub>i</sub> − Ŷ<sub>i</sub>
 Y = Xβ + u，  β̂ = (X'X)<sup>−1</sup>X'Y</div>
       <p>这里 <span class="f">k</span> 是参数个数（包括截距项），所以斜率个数是 <span class="f">k − 1</span>，残差自由度是 <span class="f">n − k</span>。老师对矩阵估计式的要求是“看见能认出来”：有一个 <span class="f">−1</span>、有 <span class="f">X'Y</span> 就够了，不要求推导。</p>
 
-      <h3>3.2 基本假定：多了一条“无多重共线性”<span class="a-mark">A卷 Q29</span></h3>
+      <h3>3.2 基本假定：多了一条“无多重共线性”<span class="a-mark">A卷 Q29</span><span class="study st-key">背诵·重点</span></h3>
       <p>多元模型的随机扰动项假定与一元完全相同：零均值、同方差、无自相关、与解释变量不相关、正态性。此外还要加一条：</p>
       <div class="def">
         <span class="label">Additional assumption · 多元模型特有</span>
@@ -1296,7 +1330,7 @@ Y = Xβ + u，  β̂ = (X'X)<sup>−1</sup>X'Y</div>
         </div>
       </div>
 
-      <h3>3.3 可决系数与调整 R²<span class="a-mark">A卷 Q28</span></h3>
+      <h3>3.3 可决系数与调整 R²<span class="a-mark">A卷 Q28</span><span class="study st-key">背诵·重点</span></h3>
       <p>R² 的定义与一元一样：<span class="f">R² = ESS/TSS = 1 − RSS/TSS</span>。多元里多了一个“调整 R²”。</p>
       <div class="eq">调整 R²：
 R̄² = 1 − [RSS / (n − k)] / [TSS / (n − 1)]
@@ -1332,7 +1366,7 @@ R̄² = 1 − [RSS / (n − k)] / [TSS / (n − 1)]
         </div>
       </div>
 
-      <h3>3.4 F 检验：所有解释变量的联合显著性<span class="a-mark">A卷 Q27</span></h3>
+      <h3>3.4 F 检验：所有解释变量的联合显著性<span class="a-mark">A卷 Q27</span><span class="study st-key">背诵·重点</span></h3>
       <div class="def">
         <span class="label">F test · 联合显著性检验</span>
         <p>原假设 <span class="f">H<sub>0</sub>: β<sub>2</sub> = β<sub>3</sub> = … = β<sub>k</sub> = 0</span>，即所有斜率同时为 0，模型整体线性关系不成立。备择假设：至少有一个斜率不为 0。</p>
@@ -1352,14 +1386,14 @@ R̄² = 1 − [RSS / (n − k)] / [TSS / (n − 1)]
         </div>
       </div>
 
-      <h3>3.5 t 检验：单个解释变量的显著性<span class="a-mark">A卷 Q8、Q27</span></h3>
+      <h3>3.5 t 检验：单个解释变量的显著性<span class="a-mark">A卷 Q8、Q27</span><span class="study st-key">背诵·重点</span></h3>
       <div class="eq">原假设： H<sub>0</sub>: β<sub>j</sub> = 0
 t 统计量： t<sub>j</sub> = β̂<sub>j</sub> / se(β̂<sub>j</sub>) ~ t(n − k)
 判别： |t<sub>j</sub>| &gt; t<sub>α/2</sub>(n − k)  或  P &lt; α  ⇒  拒绝 H<sub>0</sub></div>
       <p>多元 t 检验的含义是：<strong>在其他解释变量保持不变的条件下</strong>，<span class="f">X<sub>j</sub></span> 对 <span class="f">Y</span> 是否有显著影响。为了检验“其他变量不变时”的单独影响，就要单独做 t 检验。</p>
       <p>老师对结论写法的建议：有几个变量就写几句话。例如：“X2 对 Y 有显著影响，X3 对 Y 有显著影响，X4 对 Y 没有显著影响。”在上机实验报告里尤其要拆开写，这样最保险。</p>
 
-      <h3>3.6 自由度小结</h3>
+      <h3>3.6 自由度小结<span class="study st-recite">背诵</span></h3>
       <div class="table-wrap tight">
         <table>
           <caption>表 3-3 · 自由度怎么对应（k 为参数个数，含截距）</caption>
@@ -1444,7 +1478,7 @@ t 统计量： t<sub>j</sub> = β̂<sub>j</sub> / se(β̂<sub>j</sub>) ~ t(n −
         </table>
       </div>
 
-      <h3>4.1 定义与类型<span class="a-mark">A卷 Q11</span></h3>
+      <h3>4.1 定义与类型<span class="a-mark">A卷 Q11</span><span class="study st-key">背诵·重点</span></h3>
       <div class="def">
         <span class="label">Definition · 定义</span>
         <p><strong>多重共线性</strong>是指解释变量之间存在线性相关关系。</p>
@@ -1453,7 +1487,7 @@ t 统计量： t<sub>j</sub> = β̂<sub>j</sub> / se(β̂<sub>j</sub>) ~ t(n −
       </div>
       <p>用矩阵语言说，完全多重共线性时 <span class="f">X'X</span> 是奇异矩阵，<span class="f">(X'X)<sup>−1</sup></span> 不存在，所以 <span class="f">β̂ = (X'X)<sup>−1</sup>X'Y</span> 无法计算；近似共线性时 <span class="f">X'X</span> 接近奇异，可以求逆，但数值不稳定，估计量的方差会很大。</p>
 
-      <h3>4.2 产生原因</h3>
+      <h3>4.2 产生原因<span class="study st-recite">背诵</span></h3>
       <p>老师把原因概括为三类：<strong>经济变量有问题、数据有问题、模型设定有问题</strong>。展开写可以列四条：</p>
       <ol>
         <li><strong>经济变量本身存在内在联系（共变性）</strong>：很多经济变量会一起同向变动，例如收入与消费、GDP 与投资、价格与需求量。它们之间相关性高，是多重共线性最常见的来源。</li>
@@ -1463,7 +1497,7 @@ t 统计量： t<sub>j</sub> = β̂<sub>j</sub> / se(β̂<sub>j</sub>) ~ t(n −
       </ol>
       <p>老师说原因的重要性相对低一点，但简答题最好都写，因为“经济变量、数据、模型设定”这三类很好记，展开也不难。</p>
 
-      <h3>4.3 后果<span class="a-mark">A卷 Q13</span></h3>
+      <h3>4.3 后果<span class="a-mark">A卷 Q13</span><span class="study st-key">背诵·重点</span></h3>
       <h4>不完全多重共线性</h4>
       <ul>
         <li><strong>参数估计量的方差增大</strong>。这是最核心的后果。对第 <span class="f">j</span> 个解释变量，
@@ -1492,7 +1526,7 @@ t 统计量： t<sub>j</sub> = β̂<sub>j</sub> / se(β̂<sub>j</sub>) ~ t(n −
         </table>
       </div>
 
-      <h3>4.4 检验方法<span class="a-mark">A卷 Q12、Q30</span></h3>
+      <h3>4.4 检验方法<span class="a-mark">A卷 Q12、Q30</span><span class="study st-key">背诵·重点</span></h3>
       <ol>
         <li><strong>简单相关系数检验法</strong>：计算解释变量两两之间的相关系数 <span class="f">r<sub>ij</sub></span>。经验上，若 <span class="f">|r<sub>ij</sub>| &gt; 0.8</span>，可认为存在多重共线性。反过来不一定成立：所有两两相关系数都小于 0.8，也不能保证没有多重共线性，因为三个以上变量可能联合起来存在近似线性关系。</li>
         <li><strong>方差膨胀因子（VIF）</strong>：<span class="f">VIF<sub>j</sub> = 1 / (1 − R<sub>j</sub>²)</span>，其中 <span class="f">R<sub>j</sub>²</span> 是把 <span class="f">X<sub>j</sub></span> 对其余解释变量回归得到的可决系数。老师要求记住一句话：<strong>VIF ≥ 10 就说明存在多重共线性</strong>。</li>
@@ -1500,7 +1534,7 @@ t 统计量： t<sub>j</sub> = β̂<sub>j</sub> / se(β̂<sub>j</sub>) ~ t(n −
         <li><strong>逐步回归法</strong>：逐个把变量加入模型。如果加入某一个变量后，原本显著的变量变得不显著（或符号发生反转），说明存在多重共线性。逐步回归既是检验方法，也是补救方法。</li>
       </ol>
 
-      <h3>4.5 补救措施</h3>
+      <h3>4.5 补救措施<span class="study st-key">背诵·重点</span></h3>
       <ul>
         <li><strong>逐步回归法</strong>：最典型的处理办法。保留重要变量，剔除次要变量；加入新变量时观察原有变量是否变显著、符号是否改变。</li>
         <li><strong>对数变换</strong>：比较万能，可以试着解决多重共线性，也可以试着解决异方差，甚至自相关。老师提到异方差更主要用加权最小二乘，但对数变换三种情况都可以试。</li>
@@ -1511,7 +1545,7 @@ t 统计量： t<sub>j</sub> = β̂<sub>j</sub> / se(β̂<sub>j</sub>) ~ t(n −
       </ul>
       <p>如果是<strong>完全多重共线性</strong>，必须先剔除多余变量或重新设定模型，否则参数根本无法估计；上面这些办法主要针对不完全多重共线性。</p>
 
-      <h3>4.6 为什么 R²、F 很大，t 却不显著？<span class="a-mark">A卷 Q13</span></h3>
+      <h3>4.6 为什么 R²、F 很大，t 却不显著？<span class="a-mark">A卷 Q13</span><span class="study st-understand">理解</span></h3>
       <div class="callout insight">
         <span class="label">理解</span>
         <div class="body">
@@ -1601,7 +1635,7 @@ t 统计量： t<sub>j</sub> = β̂<sub>j</sub> / se(β̂<sub>j</sub>) ~ t(n −
         </table>
       </div>
 
-      <h3>5.1 定义：什么算异方差<span class="a-mark">A卷 Q14</span></h3>
+      <h3>5.1 定义：什么算异方差<span class="a-mark">A卷 Q14</span><span class="study st-key">背诵·重点</span></h3>
       <div class="def">
         <span class="label">Definition · 定义</span>
         <p><strong>同方差</strong>：<span class="f">Var(u<sub>i</sub> | X<sub>i</sub>) = σ²</span>，即给定 <span class="f">X<sub>i</sub></span>，随机扰动项的方差是一个常数，不随 <span class="f">i</span> 变化。</p>
@@ -1609,7 +1643,7 @@ t 统计量： t<sub>j</sub> = β̂<sub>j</sub> / se(β̂<sub>j</sub>) ~ t(n −
       </div>
       <p>老师给了一个很实用的判断：<strong>只要出现了下标 i，就说明是异方差</strong>；正常同方差的假定是没有任何下标的 <span class="f">σ²</span>。文字定义一般不用背，记公式即可。</p>
 
-      <h3>5.2 产生原因与表现形式<span class="a-mark">A卷 Q15</span></h3>
+      <h3>5.2 产生原因与表现形式<span class="a-mark">A卷 Q15</span><span class="study st-know">了解</span></h3>
       <p>原因比较杂，老师说一般不会用简答题问原因，知道下面几类即可：</p>
       <ul>
         <li><strong>截面数据</strong>：不同样本单位规模不同，扰动项的方差可能随规模变化，例如高收入家庭的消费差异更大。</li>
@@ -1619,7 +1653,7 @@ t 统计量： t<sub>j</sub> = β̂<sub>j</sub> / se(β̂<sub>j</sub>) ~ t(n −
       </ul>
       <p>表现形式有递增型（最常见，随 X 增大残差平方变大）、递减型、复杂型（先大后小或先小后大）。做图示检验时，残差平方 <span class="f">e<sub>i</sub>²</span> 对 <span class="f">X<sub>i</sub></span> 的散点图若呈喇叭口形状，就是异方差的直观信号。</p>
 
-      <h3>5.3 后果：三条必须记住<span class="a-mark">A卷 Q31</span></h3>
+      <h3>5.3 后果：三条必须记住<span class="a-mark">A卷 Q31</span><span class="study st-key">背诵·重点</span></h3>
       <ol>
         <li><strong>OLS 估计量仍然无偏，但不再有效</strong>：无偏性成立，有效性不成立（不是最小方差）。</li>
         <li><strong>t 检验和 F 检验失效</strong>，置信区间也不可靠：因为标准误的公式是在同方差假定下推导的。</li>
@@ -1634,7 +1668,7 @@ t 统计量： t<sub>j</sub> = β̂<sub>j</sub> / se(β̂<sub>j</sub>) ~ t(n −
         </div>
       </div>
 
-      <h3>5.4 检验方法<span class="a-mark">A卷 Q16</span></h3>
+      <h3>5.4 检验方法<span class="a-mark">A卷 Q16</span><span class="study st-key">背诵·重点</span></h3>
       <h4>图示检验法</h4>
       <ul>
         <li><strong>Y–X 散点图</strong>：理论上可以直接看异方差的形态，但效果很差、效率很低，只能作为粗略判断。</li>
@@ -1668,7 +1702,7 @@ t 统计量： t<sub>j</sub> = β̂<sub>j</sub> / se(β̂<sub>j</sub>) ~ t(n −
         </div>
       </div>
 
-      <h3>5.5 修正：加权最小二乘法（WLS）<span class="a-mark">A卷 Q33</span></h3>
+      <h3>5.5 修正：加权最小二乘法（WLS）<span class="a-mark">A卷 Q33</span><span class="study st-key">背诵·重点</span></h3>
       <div class="def">
         <span class="label">WLS · 加权最小二乘</span>
         <p><strong>原理</strong>：对较小的残差平方给较大的权重，对较大的残差平方给较小的权重，使加权后的残差平方和最小，从而消除异方差的影响。</p>
@@ -1682,7 +1716,7 @@ t 统计量： t<sub>j</sub> = β̂<sub>j</sub> / se(β̂<sub>j</sub>) ~ t(n −
       </ul>
       <p>除了 WLS，也可以尝试对模型做双对数或半对数变换，试图缓解异方差，但不一定有效。老师提醒：WLS 输出里的 R²、调整 R²、F 统计量要读 <strong>Weighted Statistics</strong> 那一栏，不要读错。</p>
 
-      <h3>5.6 异方差在材料分析题里的位置</h3>
+      <h3>5.6 异方差在材料分析题里的位置<span class="study st-understand">理解</span></h3>
       <p>材料分析题如果考异方差，流程是：OLS 回归 → 写方程 → 经济意义 → 拟合优度 → F 检验 → t 检验 → White/BP 检验 → 加权最小二乘 → 再次 White/BP 检验 → 判断异方差是否消除、哪个模型更好。具体模板见第 9 节。</p>
     </section>
 
@@ -1766,7 +1800,7 @@ t 统计量： t<sub>j</sub> = β̂<sub>j</sub> / se(β̂<sub>j</sub>) ~ t(n −
         </table>
       </div>
 
-      <h3>6.1 定义：AR(1) 与一阶自相关系数<span class="a-mark">A卷 Q17</span></h3>
+      <h3>6.1 定义：AR(1) 与一阶自相关系数<span class="a-mark">A卷 Q17</span><span class="study st-key">背诵·重点</span></h3>
       <div class="def">
         <span class="label">Definition · 定义</span>
         <p><strong>无自相关</strong>：<span class="f">Cov(u<sub>i</sub>, u<sub>j</sub>) = 0</span>，<span class="f">i ≠ j</span>。不同观测的随机扰动项互不相关。</p>
@@ -1782,7 +1816,7 @@ t 统计量： t<sub>j</sub> = β̂<sub>j</sub> / se(β̂<sub>j</sub>) ~ t(n −
         </div>
       </div>
 
-      <h3>6.2 产生原因与表现</h3>
+      <h3>6.2 产生原因与表现<span class="study st-understand">理解</span></h3>
       <p>自相关的原因比异方差多一些，老师说不要求死背，但选择题可能见到：</p>
       <ol>
         <li><strong>经济变量自身的滞后效应（惯性）</strong>：本期受上期影响，例如消费习惯、投资惯性。</li>
@@ -1792,7 +1826,7 @@ t 统计量： t<sub>j</sub> = β̂<sub>j</sub> / se(β̂<sub>j</sub>) ~ t(n −
       </ol>
       <p>表现上，正自相关和负自相关都有，正自相关更常见；负自相关的概率比较小，但不是没有。后面“偏大偏小”两种都有可能。</p>
 
-      <h3>6.3 后果：与异方差完全对称</h3>
+      <h3>6.3 后果：与异方差完全对称<span class="study st-key">背诵·重点</span></h3>
       <ol>
         <li><strong>OLS 估计量仍然无偏</strong>（大样本下也一致），但<strong>不再有效</strong>。</li>
         <li><strong>t 检验和 F 检验失效</strong>，置信区间不可靠。</li>
@@ -1800,7 +1834,7 @@ t 统计量： t<sub>j</sub> = β̂<sub>j</sub> / se(β̂<sub>j</sub>) ~ t(n −
       </ol>
       <p>老师原话的意思是：这部分虽然写了四行字，本质上跟异方差那三行一模一样。原因是：自相关意味着相邻观测不独立，样本提供的有效信息变少；在正自相关时，通常的标准误公式往往会低估真实标准误，t 值偏大，容易把不显著的变量说成显著。</p>
 
-      <h3>6.4 检验方法<span class="a-mark">A卷 Q18、Q24、Q32、Q34</span></h3>
+      <h3>6.4 检验方法<span class="a-mark">A卷 Q18、Q24、Q32、Q34</span><span class="study st-key">背诵·重点</span></h3>
       <h4>图示检验法</h4>
       <ul>
         <li><strong><span class="f">e<sub>t</sub></span> 与 <span class="f">e<sub>t−1</sub></span> 的散点图</strong>：看相邻两期残差是否相关；正相关时点大多落在第一、三象限，负相关时落在第二、四象限。</li>
@@ -1861,7 +1895,7 @@ t 统计量： t<sub>j</sub> = β̂<sub>j</sub> / se(β̂<sub>j</sub>) ~ t(n −
         <li>上机实验里，原模型 BG 检验 <span class="f">TR² = 8.512291，P = 0.0142</span>，存在自相关；科克伦-奥克特修正后 <span class="f">TR² = 4.710899，P = 0.0949</span>，在 0.05 水平下不拒绝，自相关消除。</li>
       </ul>
 
-      <h3>6.5 修正：广义差分法与科克伦-奥克特法<span class="a-mark">A卷 Q19</span></h3>
+      <h3>6.5 修正：广义差分法与科克伦-奥克特法<span class="a-mark">A卷 Q19</span><span class="study st-key">背诵·重点</span></h3>
       <div class="def">
         <span class="label">广义差分法</span>
         <p>若 <span class="f">u<sub>t</sub> = ρu<sub>t−1</sub> + ε<sub>t</sub></span>，把原模型 <span class="f">Y<sub>t</sub> = β<sub>1</sub> + β<sub>2</sub>X<sub>t</sub> + u<sub>t</sub></span> 滞后一期并乘以 <span class="f">ρ</span>，两式相减：</p>
@@ -1871,7 +1905,7 @@ t 统计量： t<sub>j</sub> = β̂<sub>j</sub> / se(β̂<sub>j</sub>) ~ t(n −
       <p><strong>科克伦-奥克特法（Cochrane-Orcutt）</strong>是广义差分法的具体做法：先用 OLS 估计原模型，得到残差 <span class="f">e<sub>t</sub></span>；再用 <span class="f">e<sub>t</sub> = ρ̂e<sub>t−1</sub> + v<sub>t</sub></span> 估计 <span class="f">ρ̂</span>；然后用 <span class="f">ρ̂</span> 做广义差分变换，重新估计模型；必要时迭代。EViews 里就是在方程中加入 <span class="f">AR(1)</span> 项，输出会给出 <span class="f">ρ</span> 的估计值和 t 统计量。</p>
       <p>老师提醒：考试题目里会直接出现“科克伦-奥克特法”这几个字；名字一时背不下来没关系，看到要认识，知道它属于广义差分法。广义差分法的原理比较少直接问，但材料分析题要会写步骤。</p>
 
-      <h3>6.6 异方差与自相关对照</h3>
+      <h3>6.6 异方差与自相关对照<span class="study st-understand">理解</span></h3>
       <div class="table-wrap wide">
         <table>
           <caption>表 6-4 · 异方差与自相关：一张表分清</caption>
@@ -2429,7 +2463,7 @@ d ≈ 2(1 − ρ̂)
         </div>
       </div>
 
-      <h3>9.1 共同前半段：五步走</h3>
+      <h3>9.1 共同前半段：五步走<span class="study st-key">背诵·重点</span></h3>
       <div class="table-wrap wide">
         <table>
           <caption>表 9-1 · 共同前半段的规范句式</caption>
@@ -2473,7 +2507,7 @@ t = (t<sub>1</sub>)    (t<sub>2</sub>)    (t<sub>3</sub>)    …
 R² = …    Adjusted R² = …    F = …    DW = …</div>
       <p>写法要点：系数下面一行括号里是<strong>标准误</strong>，再下一行是 <strong>t 统计量</strong>；<span class="f">R²</span>、调整 <span class="f">R²</span>、<span class="f">F</span>、<span class="f">DW</span> 从回归输出底部读。写具体数字的方程时，数字不戴帽。若解释变量取了对数，经济意义按“谁取对数谁变百分号”解释。</p>
 
-      <h3>9.2 异方差路线：White / BP → WLS</h3>
+      <h3>9.2 异方差路线：White / BP → WLS<span class="study st-key">背诵·重点</span></h3>
       <p>第 ①–⑤ 步按上面完成。第 ⑥ 步开始分叉：</p>
       <ol>
         <li><strong>White / BP 检验</strong></li>
@@ -2506,7 +2540,7 @@ R² = …    Adjusted R² = …    F = …    DW = …</div>
         </div>
       </div>
 
-      <h3>9.3 自相关路线：DW / BG → 科克伦-奥克特法</h3>
+      <h3>9.3 自相关路线：DW / BG → 科克伦-奥克特法<span class="study st-key">背诵·重点</span></h3>
       <p>第 ①–⑤ 步同样按上面完成。第 ⑥ 步开始分叉：</p>
       <ol>
         <li><strong>DW 检验与 BG 检验</strong></li>
@@ -2540,7 +2574,7 @@ R² = …    Adjusted R² = …    F = …    DW = …</div>
         </div>
       </div>
 
-      <h3>9.4 EViews 输出怎么读</h3>
+      <h3>9.4 EViews 输出怎么读<span class="study st-recite">背诵</span></h3>
       <div class="table-wrap wide">
         <table>
           <caption>表 9-2 · EViews 回归输出与检验表的读数位置</caption>
@@ -2560,7 +2594,7 @@ R² = …    Adjusted R² = …    F = …    DW = …</div>
         </table>
       </div>
 
-      <h3>9.5 最后怎么判断“哪个模型更好”</h3>
+      <h3>9.5 最后怎么判断“哪个模型更好”<span class="study st-recite">背诵</span></h3>
       <div class="callout exam">
         <span class="label">结论模板</span>
         <div class="body">
@@ -2590,7 +2624,7 @@ R² = …    Adjusted R² = …    F = …    DW = …</div>
 
       <p>选择题和判断题考的是“有没有真正分清”。下面按模块列出最常见的陷阱，左边是容易记错的说法，右边是正确理解。</p>
 
-      <h3>10.1 回归基础</h3>
+      <h3>10.1 回归基础<span class="study st-understand">理解</span></h3>
       <div class="table-wrap wide">
         <table>
           <caption>表 10-1 · 回归基础易错点</caption>
@@ -2616,7 +2650,7 @@ R² = …    Adjusted R² = …    F = …    DW = …</div>
         </table>
       </div>
 
-      <h3>10.2 多重共线性</h3>
+      <h3>10.2 多重共线性<span class="study st-understand">理解</span></h3>
       <div class="table-wrap wide">
         <table>
           <caption>表 10-2 · 多重共线性易错点</caption>
@@ -2635,7 +2669,7 @@ R² = …    Adjusted R² = …    F = …    DW = …</div>
         </table>
       </div>
 
-      <h3>10.3 异方差与自相关</h3>
+      <h3>10.3 异方差与自相关<span class="study st-understand">理解</span></h3>
       <div class="table-wrap wide">
         <table>
           <caption>表 10-3 · 异方差与自相关易错点</caption>
@@ -2755,7 +2789,7 @@ R² = …    Adjusted R² = …    F = …    DW = …</div>
         </table>
       </div>
 
-      <h3>手算技巧</h3>
+      <h3>手算技巧<span class="study st-recite">背诵</span></h3>
       <ul>
         <li><strong>F 统计量用乘法形式</strong>：<span class="f">F = [R²/(k−1)] × [(n−k)/(1−R²)]</span>，比连续做两次除法好算。</li>
         <li><strong>中间多留一位，最后四舍五入到两位</strong>。例如 <span class="f">0.36/17 = 0.021176…</span>，保留四位再除。</li>
